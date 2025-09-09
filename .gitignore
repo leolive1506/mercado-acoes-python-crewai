@@ -1,0 +1,37 @@
+# Arquivos de cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+venv/
+.env
+.venv/
+
+# Configurações locais/IDE
+*.vscode/
+*.idea/
+
+# Logs e arquivos temporários
+*.log
+*.pot
+*.pyc
+*.tmp
+
+# Testes
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+htmlcov/
+
+# Build e distribuição
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Configurações do sistema
+.DS_Store
+Thumbs.db
